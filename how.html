@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Как работает — МаркетПомощник</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="container header__inner">
+      <a href="index.html" class="logo">
+        <svg class="logo__mark" viewBox="0 0 20 20"><g fill="#fff"><circle cx="3" cy="3" r="2"/><circle cx="10" cy="3" r="2" opacity=".4"/><circle cx="17" cy="3" r="2"/><circle cx="3" cy="10" r="2"/><circle cx="10" cy="10" r="2"/><circle cx="17" cy="10" r="2"/><circle cx="3" cy="17" r="2"/><circle cx="10" cy="17" r="2" opacity=".4"/><circle cx="17" cy="17" r="2" fill="#e6ff3d"/></g></svg>
+        МаркетПомощник
+      </a>
+      <nav class="nav">
+        <a href="index.html" class="nav__link">Главная</a>
+        <a href="features.html" class="nav__link">Возможности</a>
+        <a href="how.html" class="nav__link nav__link--active">Как работает</a>
+        <a href="pricing.html" class="nav__link">Тарифы</a>
+        <a href="faq.html" class="nav__link">FAQ</a>
+        <a href="contacts.html" class="nav__link">Контакты</a>
+        <a href="contacts.html" class="btn btn--outline btn--small">Оставить заявку <span class="btn__arrow">›</span></a>
+      </nav>
+      <button class="burger" aria-label="Меню">☰</button>
+    </div>
+    <div class="header__progress"><span></span></div>
+  </header>
+
+  <section class="page-hero">
+    <div class="container">
+      <p class="eyebrow">01 / Процесс / <b>4 шага</b></p>
+      <h1>Как работает<br>МаркетПомощник.</h1>
+      <p class="page-hero__lead">Четыре простых шага от подключения до запуска ИИ-ассистента.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="steps reveal">
+        <div class="step"><div class="step__num">01</div><h3>Подключение</h3><p>Интеграция с личным кабинетом маркетплейса через API или выгрузку данных. Занимает 1–2 часа.</p></div>
+        <div class="step"><div class="step__num">02</div><h3>Обучение</h3><p>Загрузка базы знаний: FAQ, условия возвратов, описания товаров, скрипты ответов. Ассистент адаптируется под ваш стиль.</p></div>
+        <div class="step"><div class="step__num">03</div><h3>Тестирование</h3><p>Проверка ответов на типовых диалогах, настройка тона и границ компетенций.</p></div>
+        <div class="step"><div class="step__num">04</div><h3>Запуск</h3><p>Включение в работу с контролем качества и постепенной передачей диалогов. Поддержка 24/7 с первого дня.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ДЕМО-ЧАТ -->
+  <section class="section layers">
+    <div class="layers__shape" aria-hidden="true"></div>
+    <div class="container">
+      <div class="section__head reveal">
+        <div>
+          <p class="eyebrow">02 / Демо</p>
+          <h2>Диалог с ИИ-ассистентом.</h2>
+        </div>
+        <p class="section__aside">Нажмите на типовой вопрос — ассистент ответит так, как ответил бы реальному покупателю.</p>
+      </div>
+
+      <div class="chat reveal">
+        <div class="chat__header">
+          <div class="chat__avatar"></div>
+          <div>
+            <div class="chat__name">МаркетПомощник</div>
+            <div class="chat__status">онлайн</div>
+          </div>
+        </div>
+        <div class="chat__body" id="chatBody">
+          <div class="msg msg--bot">Здравствуйте! Я ИИ-ассистент магазина. Чем могу помочь?</div>
+        </div>
+        <div class="chat__suggestions" id="chatSuggestions">
+          <button class="suggestion" data-q="status">
+            <svg class="suggestion__icon ic" viewBox="0 0 24 24"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9z"/><path d="M4 7.5l8 4.5 8-4.5M12 12v9"/></svg>
+            Где мой заказ?
+          </button>
+          <button class="suggestion" data-q="return">
+            <svg class="suggestion__icon ic" viewBox="0 0 24 24"><path d="M18 8a7 7 0 1 0 1 5"/><path d="M19 3v5h-5"/></svg>
+            Как оформить возврат?
+          </button>
+          <button class="suggestion" data-q="size">
+            <svg class="suggestion__icon ic" viewBox="0 0 24 24"><rect x="3" y="8" width="18" height="8" rx="1"/><path d="M7 8v3M11 8v4M15 8v3M19 8v4"/></svg>
+            Как подобрать размер?
+          </button>
+          <button class="suggestion" data-q="operator">
+            <svg class="suggestion__icon ic" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-7 8-7s8 3 8 7"/></svg>
+            Соединить с оператором
+          </button>
+        </div>
+      </div>
+
+      <div class="cta reveal">
+        <h2>Готовы начать?</h2>
+        <a href="contacts.html" class="btn btn--red">Оставить заявку <span class="btn__arrow">›</span></a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <span class="footer__logo">МаркетПомощник</span>
+      <nav class="footer__nav">
+        <a href="features.html">Возможности</a>
+        <a href="pricing.html">Тарифы</a>
+        <a href="faq.html">FAQ</a>
+        <a href="contacts.html">Контакты</a>
+      </nav>
+      <span class="footer__copy">© 2026</span>
+      <p class="footer__note">Учебный демонстрационный проект. Сайт не является публичной офертой. Данные формы не отправляются.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

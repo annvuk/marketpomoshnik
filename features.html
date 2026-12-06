@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Возможности — МаркетПомощник</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="container header__inner">
+      <a href="index.html" class="logo">
+        <svg class="logo__mark" viewBox="0 0 20 20"><g fill="#fff"><circle cx="3" cy="3" r="2"/><circle cx="10" cy="3" r="2" opacity=".4"/><circle cx="17" cy="3" r="2"/><circle cx="3" cy="10" r="2"/><circle cx="10" cy="10" r="2"/><circle cx="17" cy="10" r="2"/><circle cx="3" cy="17" r="2"/><circle cx="10" cy="17" r="2" opacity=".4"/><circle cx="17" cy="17" r="2" fill="#e6ff3d"/></g></svg>
+        МаркетПомощник
+      </a>
+      <nav class="nav">
+        <a href="index.html" class="nav__link">Главная</a>
+        <a href="features.html" class="nav__link nav__link--active">Возможности</a>
+        <a href="how.html" class="nav__link">Как работает</a>
+        <a href="pricing.html" class="nav__link">Тарифы</a>
+        <a href="faq.html" class="nav__link">FAQ</a>
+        <a href="contacts.html" class="nav__link">Контакты</a>
+        <a href="contacts.html" class="btn btn--outline btn--small">Оставить заявку <span class="btn__arrow">›</span></a>
+      </nav>
+      <button class="burger" aria-label="Меню">☰</button>
+    </div>
+    <div class="header__progress"><span></span></div>
+  </header>
+
+  <section class="page-hero">
+    <div class="container">
+      <p class="eyebrow">01 / Возможности / <b>6 функций</b></p>
+      <h1>Возможности<br>ИИ-ассистента.</h1>
+      <p class="page-hero__lead">Шесть ключевых функций для автоматизации службы поддержки маркетплейсов.</p>
+    </div>
+  </section>
+
+  <section class="section layers">
+    <div class="layers__shape" aria-hidden="true"></div>
+    <div class="container">
+      <div class="grid grid--3">
+        <div class="glass-card reveal">
+          <span class="glass-card__num">01</span>
+          <svg class="glass-card__icon ic" viewBox="0 0 64 64"><path d="M10 14h44v28H28l-10 8v-8h-8z"/><circle class="ic-dot" cx="22" cy="28" r="2"/><circle class="ic-dot" cx="32" cy="28" r="2"/><circle class="ic-accent" cx="42" cy="28" r="2.4"/></svg>
+          <h3>Автоответы</h3>
+          <p>Отвечает на типовые вопросы покупателей о размерах, доставке, наличии и характеристиках. Работает 24/7, без ожидания оператора.</p>
+          <ul class="glass-card__list">
+            <li>Размеры и параметры товаров</li>
+            <li>Сроки и стоимость доставки</li>
+            <li>Наличие на складе</li>
+            <li>Характеристики и комплектация</li>
+          </ul>
+        </div>
+        <div class="glass-card reveal">
+          <span class="glass-card__num">02</span>
+          <svg class="glass-card__icon ic" viewBox="0 0 64 64"><path d="M48 22a18 18 0 1 0 3 14"/><path d="M50 10v12H38"/><circle class="ic-accent" cx="32" cy="32" r="2.5"/></svg>
+          <h3>Возвраты</h3>
+          <p>Принимает заявки на возврат, проверяет условия (срок, состояние товара) и передаёт оператору только сложные случаи.</p>
+          <ul class="glass-card__list">
+            <li>Приём заявок на возврат</li>
+            <li>Проверка условий возврата</li>
+            <li>Эскалация сложных случаев</li>
+            <li>Инструкции для покупателя</li>
+          </ul>
+        </div>
+        <div class="glass-card reveal">
+          <span class="glass-card__num">03</span>
+          <svg class="glass-card__icon ic" viewBox="0 0 64 64"><path d="M32 8l22 12v24L32 56 10 44V20z"/><path d="M10 20l22 12 22-12M32 32v24"/><circle class="ic-accent" cx="32" cy="32" r="2.5"/></svg>
+          <h3>Статусы заказов</h3>
+          <p>Сообщает покупателю актуальный статус заказа по номеру, без участия оператора. Интеграция с API маркетплейса.</p>
+          <ul class="glass-card__list">
+            <li>Проверка статуса по номеру</li>
+            <li>Уведомления об изменении</li>
+            <li>Информация о доставке</li>
+            <li>Трекинг посылок</li>
+          </ul>
+        </div>
+        <div class="glass-card reveal">
+          <span class="glass-card__num">04</span>
+          <svg class="glass-card__icon ic" viewBox="0 0 64 64"><path d="M32 8l7 15 16 2-12 11 3 16-14-8-14 8 3-16L9 25l16-2z"/><circle class="ic-accent" cx="32" cy="32" r="2.5"/></svg>
+          <h3>Отзывы</h3>
+          <p>Анализирует отзывы, отвечает на нейтральные и положительные, эскалирует негативные для ручной обработки.</p>
+          <ul class="glass-card__list">
+            <li>Анализ тональности</li>
+            <li>Автоответы на положительные</li>
+            <li>Эскалация негативных</li>
+            <li>Шаблоны благодарности</li>
+          </ul>
+        </div>
+        <div class="glass-card reveal">
+          <span class="glass-card__num">05</span>
+          <svg class="glass-card__icon ic" viewBox="0 0 64 64"><path d="M10 54h44"/><path d="M16 46V34M28 46V22M40 46V28M52 46V14"/><circle class="ic-accent" cx="52" cy="10" r="2.5"/></svg>
+          <h3>Аналитика</h3>
+          <p>Считает количество обращений, популярные темы, среднее время ответа и долю диалогов, решённых без оператора.</p>
+          <ul class="glass-card__list">
+            <li>Обращения по дням</li>
+            <li>Популярные темы вопросов</li>
+            <li>Среднее время ответа</li>
+            <li>Доля автоматических решений</li>
+          </ul>
+        </div>
+        <div class="glass-card reveal">
+          <span class="glass-card__num">06</span>
+          <svg class="glass-card__icon ic" viewBox="0 0 64 64"><circle cx="32" cy="32" r="22"/><ellipse cx="32" cy="32" rx="10" ry="22"/><path d="M10 32h44"/><circle class="ic-accent" cx="47" cy="17" r="2.5"/></svg>
+          <h3>Мультиязычность</h3>
+          <p>Поддерживает русский, английский и другие языки для международных площадок. Определяет язык покупателя автоматически.</p>
+          <ul class="glass-card__list">
+            <li>Русский язык</li>
+            <li>Английский язык</li>
+            <li>Автоопределение языка</li>
+            <li>Перевод ответов</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="cta reveal">
+        <h2>Хотите увидеть<br>в действии?</h2>
+        <a href="how.html" class="btn btn--red">Перейти к демо-чату <span class="btn__arrow">›</span></a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <span class="footer__logo">МаркетПомощник</span>
+      <nav class="footer__nav">
+        <a href="features.html">Возможности</a>
+        <a href="pricing.html">Тарифы</a>
+        <a href="faq.html">FAQ</a>
+        <a href="contacts.html">Контакты</a>
+      </nav>
+      <span class="footer__copy">© 2026</span>
+      <p class="footer__note">Учебный демонстрационный проект. Сайт не является публичной офертой. Данные формы не отправляются.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
